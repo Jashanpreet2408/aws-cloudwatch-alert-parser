@@ -1,0 +1,1 @@
+{"Records":[{"Sns":{"Message":"{not-valid-json"}},{"Sns":{"Message":"{\"AlarmName\":\"High-CPU-Web-01\",\"NewStateValue\":\"ALARM\",\"NewStateReason\":\"CPU > 90%\",\"Region\":\"eu-central-1\",\"Trigger\":{\"MetricName\":\"CPUUtilization\"}}"}}]}

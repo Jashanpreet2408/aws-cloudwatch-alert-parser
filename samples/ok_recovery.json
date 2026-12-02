@@ -1,0 +1,1 @@
+{"Records":[{"Sns":{"Message":"{\"AlarmName\":\"Prod-EC2-Node-Down\",\"NewStateValue\":\"OK\",\"NewStateReason\":\"Threshold Crossed: 1 datapoint [0.0] < 1.0.\",\"Region\":\"US East (N. Virginia)\",\"Trigger\":{\"MetricName\":\"StatusCheckFailed\"}}"}}]}
